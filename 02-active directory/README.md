@@ -62,5 +62,6 @@ This provides the foundation for employee onboarding, access management, authent
 ## Evidence
 
 The following screenshot demonstrates the Active Directory organizational structure and successful domain controller discovery from the employee workstation.
+![Active Directory Configuration and Validation](02-active-directory-validation.png)
 
 
