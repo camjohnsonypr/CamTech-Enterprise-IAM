@@ -44,7 +44,7 @@ Configured a domain-wide account lockout policy using Group Policy Management.
 - Located the affected employee in Active Directory.
 - Verified the account's locked status.
 
-![Account Lockout Investigation](michaellockout.png)
+![Account Lockout Investigation](michaelockout.png)
 
 ### Resolution
 
