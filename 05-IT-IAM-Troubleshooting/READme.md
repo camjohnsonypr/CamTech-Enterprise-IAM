@@ -80,7 +80,7 @@ Used Windows networking commands to isolate the issue.
 | ping 192.168.10.10 | Test network connectivity | Successful |
 | nslookup camtech.com | Test DNS resolution | Timed out |
 
-![DNS Investigation](dnsdiagnosis.png)
+![DNS Investigation](dns2.png)
 
 ### Root Cause
 
