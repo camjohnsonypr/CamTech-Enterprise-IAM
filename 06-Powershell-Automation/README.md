@@ -38,13 +38,13 @@ Performed the following tasks using PowerShell:
 - Assigned GG_Sales security group membership.
 - Verified account status and permissions.
 
-![Jessica Provisioned](JessicaProvisioned.png)
+![Jessica Provisioned](jessicaProvisioned.png)
 
 ### Access Validation
 
 Successfully authenticated on the domain-joined employee workstation and verified access to the Sales departmental file share.
 
-![Jessica Access Granted](JessicaAccessGranted.png)
+![Jessica Access Granted](jessicaaccessgranted.png)
 
 ## 3. Employee Offboarding
 
@@ -55,7 +55,7 @@ Simulated employee termination using PowerShell.
 - Verified the disabled account status.
 - Preserved the identity record.
 
-![Jessica Offboarded](JessicaOffboarded.png)
+![Jessica Offboarded](jessicaoffboarded.png)
 
 ---
 
@@ -84,7 +84,7 @@ Created a CSV file containing five fictional employees across three departments.
 9. Required password changes at first login.
 10. Enabled and verified employee accounts.
 
-![Bulk Onboarding](BulkOnboarding.png)
+![Bulk Onboarding](bulkonboarding.png)
 
 ## 5. Troubleshooting
 
