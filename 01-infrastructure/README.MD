@@ -41,4 +41,4 @@ This infrastructure simulates a centralized enterprise environment where adminis
 
 ## Infrastructure Evidence
 
-Screenshots documenting the virtual environment will be included in this directory.
+![CamTech Virtual Infrastructure](01-virtualbox-environment.png)
