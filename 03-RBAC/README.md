@@ -29,21 +29,21 @@ CamTech requires its Sales department to have access to sensitive sales document
 - Preserved essential administrative and system permissions.
 
 ## Evidence 1 — NTFS Permission Configuration
-![Sales NTFS Permissions](salespermissions.png)
+![Sales NTFS Permissions](01-sales-ntfs-permissions.png)
 
 
 
 ## Evidence 2 — Authorized Employee Access
+![Nathan Authorized Access](nathangranted.png)
 
 
 
-![Nathan Authorized Access](Nathangranted.png)
 
 ## Evidence 3 — Unauthorized Access Prevention
+![Sarah Access Denied](SarahDenied.png)
 
 
 
-![Sarah Access Denied](sarahdenied.png)
 
 ## Access Validation Results
 
