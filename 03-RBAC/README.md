@@ -30,17 +30,17 @@ CamTech requires its Sales department to have access to sensitive sales document
 
 ## Evidence 1 — NTFS Permission Configuration
 
-![Sales NTFS Permissions](01-sales-ntfs-permissions.webp)
+
 
 ## Evidence 2 — Authorized Employee Access
 
-Nathan successfully accessed, modified, and saved the Sales report from a domain-joined workstation.
+
 
 ![Nathan Authorized Access](Nathangranted.png)
 
 ## Evidence 3 — Unauthorized Access Prevention
 
-Sarah attempted to access the Sales network share but was denied access because she did not possess the required permissions.
+
 
 ![Sarah Access Denied](sarahdenied.png)
 
