@@ -38,7 +38,7 @@ Performed the following tasks using PowerShell:
 - Assigned GG_Sales security group membership.
 - Verified account status and permissions.
 
-![Jessica Provisioned](jessicaProvisioned.png)
+![Jessica Provisioned](jessicaprovisioned.png)
 
 ### Access Validation
 
