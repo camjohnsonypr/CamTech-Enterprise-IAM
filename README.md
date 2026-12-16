@@ -30,7 +30,7 @@ This project demonstrates traditional on-premises Active Directory administratio
 | [03 - Role-Based Access Control](./03-RBAC) | Security groups, file permissions and access validation |
 | [04 - Identity Lifecycle Management](./04-Identity-Lifecycle) | Employee onboarding, transfers and offboarding |
 | [05 - IT and IAM Troubleshooting](./05-IT-IAM-Troubleshooting) | Account lockouts and DNS troubleshooting |
-| [06 - PowerShell Automation](./06-PowerShell-Automation) | Individual and bulk employee provisioning |
+| [06 - PowerShell Automation](./06-Powershell-Automation) | Individual and bulk employee provisioning |
 | [07 - Microsoft Entra ID](./07-Microsoft-Entra-ID) | Cloud identity administration and lifecycle management |
 
 ## Enterprise Environment
@@ -85,8 +85,8 @@ The on-premises and cloud environments operate independently. Hybrid identity sy
 
 ## Automation Resources
 
-- [Sample Employee CSV](./06-PowerShell-Automation/employees.csv)
-- [Bulk Onboarding PowerShell Script](./06-PowerShell-Automation/Bulk-Onboarding.ps1)
+- [Sample Employee CSV](./06-Powershell-Automation/employees.csv)
+- [Bulk Onboarding PowerShell Script](./06-Powershell-Automation/Bulk-Onboarding.ps1)
 
 The published onboarding script consolidates individually practiced commands into a reusable example. The consolidated script has not been independently tested as a single execution.
 
