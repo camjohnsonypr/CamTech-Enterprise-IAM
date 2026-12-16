@@ -1,63 +1,113 @@
-# CamTech | Enterprise Identity & Access Management Lab
+# CamTech Enterprise IAM Lab
 
 ## Project Overview
 
-CamTech is a fictional company I created to simulate an enterprise IT environment and develop practical cybersecurity, system administration, and Identity & Access Management (IAM) skills.
+A hands-on enterprise Identity and Access Management (IAM) home lab designed to simulate real-world IT administration, technical support, and identity security operations.
 
-This project demonstrates my ability to build, configure, secure, and manage a Windows-based enterprise environment through realistic business scenarios.
+CamTech is a fictional organization with Sales, Information Technology, and Management departments.
 
-## Lab Environment
+This project demonstrates traditional on-premises Active Directory administration, PowerShell automation, and cloud identity management using Microsoft Entra ID.
 
-| Technology | Purpose |
+## Technologies
+
+- Windows Server 2025
+- Windows 11
+- Oracle VirtualBox
+- Active Directory Domain Services
+- Microsoft Entra ID
+- Windows PowerShell
+- DNS
+- Group Policy
+- NTFS Permissions
+- Role-Based Access Control (RBAC)
+
+## Project Documentation
+
+| Chapter | Description |
 |---|---|
-| Oracle VirtualBox | Virtualization |
-| Windows Server 2025 | Domain controller |
-| Windows 11 Pro | Employee workstation |
-| Active Directory | Centralized identity management |
-| DNS | Domain name resolution |
-| NTFS | File and folder access control |
+| [01 - Enterprise Infrastructure](./01-infrastructure) | Virtual machines and enterprise network configuration |
+| [02 - Active Directory](./02-active%20directory) | Domain services, organizational units and domain authentication |
+| [03 - Role-Based Access Control](./03-RBAC) | Security groups, file permissions and access validation |
+| [04 - Identity Lifecycle Management](./04-Identity-Lifecycle) | Employee onboarding, transfers and offboarding |
+| [05 - IT and IAM Troubleshooting](./05-IT-IAM-Troubleshooting) | Account lockouts and DNS troubleshooting |
+| [06 - PowerShell Automation](./06-PowerShell-Automation) | Individual and bulk employee provisioning |
+| [07 - Microsoft Entra ID](./07-Microsoft-Entra-ID) | Cloud identity administration and lifecycle management |
 
-## Network Configuration
+## Enterprise Environment
 
-- **Domain:** camtech.com
-- **Server IP:** 192.168.10.10
-- **Network:** Isolated internal virtual network
-- **Virtual Machines:** 2
+### On-Premises Infrastructure
 
-## Company Structure
+- Domain: camtech.com
+- Domain Controller: DC-01
+- Domain Controller IP: 192.168.10.10
+- Domain-joined Windows 11 employee workstation
+- Isolated virtual network
 
-CamTech consists of three departments:
+### Cloud Infrastructure
 
-- Information Technology (IT)
-- Sales
-- Management
+- Microsoft Entra ID Free tenant
+- Cloud-only employee identities
+- Departmental security groups
+- Built-in administrative roles
 
-Each department is represented by an Organizational Unit (OU) within Active Directory.
+The on-premises and cloud environments operate independently. Hybrid identity synchronization was outside the scope of this project.
 
-## Project Roadmap
+## Skills Demonstrated
 
-- [x] Virtual machine deployment
-- [x] Active Directory configuration
-- [x] Domain-joined workstation
-- [x] Employee account creation
-- [x] Password reset and authentication troubleshooting
-- [x] Security group configuration
-- [x] Departmental file permission configuration
-- [ ] Access validation and security testing
-- [ ] Employee department transfers
-- [ ] Employee offboarding
-- [ ] Account lockout troubleshooting
-- [ ] PowerShell automation
-- [ ] Microsoft Entra ID integration
+### Identity and Access Management
+
+- User account provisioning and deprovisioning
+- Joiner, Mover, Leaver (JML) lifecycle management
+- Role-based access control
+- Security group administration
+- Least privilege
+- Password resets
+- Account lockout resolution
+- Cloud session revocation
+
+### Technical Support
+
+- Windows Server administration
+- Windows workstation administration
+- Domain authentication
+- DNS troubleshooting
+- Group Policy configuration
+- File share permissions
+- Simulated support ticket resolution
+
+### PowerShell Automation
+
+- Active Directory PowerShell cmdlets
+- CSV-based employee provisioning
+- Variables and foreach loops
+- Automated security group assignments
+- Account activation and verification
+
+## Automation Resources
+
+- [Sample Employee CSV](./06-PowerShell-Automation/employees.csv)
+- [Bulk Onboarding PowerShell Script](./06-PowerShell-Automation/Bulk-Onboarding.ps1)
+
+The published onboarding script consolidates individually practiced commands into a reusable example. The consolidated script has not been independently tested as a single execution.
 
 ## Security Principles
 
-- Role-Based Access Control (RBAC)
-- Principle of Least Privilege
-- Identity Lifecycle Management
-- Authentication and Authorization
-- Access Provisioning and Deprovisioning
+- Least privilege
+- Role-based access control
+- Identity lifecycle management
+- Account and access validation
+- Secure credential handling
+- Authentication and authorization
+- MFA and administrative role awareness
+
+## Project Status
+
+All seven foundational lab chapters completed.
+
+Ongoing development focuses on independent troubleshooting, PowerShell proficiency, and cloud identity administration.
 
 ## Disclaimer
 
-This is an ongoing educational home lab. All company information, employee identities, and business resources are fictional.
+This project is an independent educational home lab. All employee identities, business operations, and support tickets are fictional.
+
+This project represents practical lab experience rather than production enterprise administration.
